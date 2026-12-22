@@ -15,7 +15,7 @@ The Vercel account API returned `Seawall Config not found` for reads and a scope
 
 ## Limits
 
-User agents and Fetch Metadata can be spoofed by non-browser clients. Visible content and browser-delivered assets can be saved. `shear559/fabius-landing` is public; the source remains readable through GitHub. Repository visibility was not changed. Conventional search agents and social preview fetches are intentionally allowed.
+User agents and Fetch Metadata can be spoofed by non-browser clients. Visible content and browser-delivered assets can be saved. `Ariel-Shemesh/fabius-landing` is public; the source remains readable through GitHub. Repository visibility was not changed. Conventional search agents and social preview fetches are intentionally allowed.
 
 ## Verification and rollback
 

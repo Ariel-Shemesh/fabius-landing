@@ -11,7 +11,7 @@
 </p>
 
 
-The public website for [Fabius](https://github.com/shear559/fabius), a coordinated working method for AI agents.
+The public website for [Fabius](https://github.com/Ariel-Shemesh/fabius), a coordinated working method for AI agents.
 
 [Website](https://fabius-landing.vercel.app)
 

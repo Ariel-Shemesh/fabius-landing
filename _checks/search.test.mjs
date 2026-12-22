@@ -40,7 +40,7 @@ test('the sitemap covers canonical HTML pages and the public paper', () => {
     const source = entity(html, 'SoftwareSourceCode');
     assert.equal(page.about['@id'], source['@id']);
     assert.equal(source.author['@id'], entity(html, 'Person')['@id']);
-    assert.equal(source.codeRepository, 'https://github.com/shear559/fabius');
+    assert.equal(source.codeRepository, 'https://github.com/Ariel-Shemesh/fabius');
   }
   assert.equal(titles.size, pages.size);
   assert.equal(descriptions.size, pages.size);
