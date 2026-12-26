@@ -1,8 +1,10 @@
-<p>
-  <img src=".github/assets/readme-banner.webp" alt="Fabius Website — A working method for AI agents" width="100%" />
-</p>
+![Fabius skill map drawn as a network of beetles](.github/assets/cover.jpg)
 
 # Fabius Website
+
+[Explore the site](https://fabius-landing.vercel.app) · [Get the Fabius plugin](https://github.com/Ariel-Shemesh/fabius)
+
+Select a beetle to see which skill it represents. Then follow a request through the router and Parcus to the two specialists chosen for the task. The site explains how Fabius makes that choice and gives visitors installation steps for Claude Code, Codex and Grok Build.
 
 <p>
   <img src=".github/assets/tech-javascript.svg" alt="JavaScript" height="30" />
@@ -10,18 +12,21 @@
   <img src=".github/assets/tech-css.svg" alt="CSS" height="30" />
 </p>
 
+## Three routes through the same map
 
-The public website for [Fabius](https://github.com/Ariel-Shemesh/fabius), a coordinated working method for AI agents.
+| Sample request | Specialist pair |
+| --- | --- |
+| Design an uploader that can resume after an outage | Disciplina and Machina |
+| Check the chance of rolling a six in three attempts | Scientia and Disciplina |
+| Compare studies of training data quality | Scientia and Doctrina |
 
-[Website](https://fabius-landing.vercel.app)
-
-The site explains the method, shows the skill hierarchy and directs visitors to installation, research and support. The routing animation illustrates three tasks. The prompts and skill assignments are local examples. The demo sends no requests to AI models.
+The prompts and routes live in [app.js](assets/landing/v3/app.js). The browser plays them locally without calling a model. The [skill guide](skills.html) follows a mobile form repair and describes all fifteen skills.
 
 ## Implementation
 
-The website uses authored HTML, CSS and JavaScript with an original beetle-based visual identity, local assets and motion modules. It has no application build step, account system or AI inference backend.
+HTML carries the examples and installation instructions. CSS adapts the layout, and JavaScript draws the beetle network with the Canvas 2D API. Explore the map by pointer, touch or arrow keys. The animation responds to reduced-motion preferences.
 
-Provider and model marks describe compatibility context; they do not establish partnership or restrict Fabius to a fixed model list.
+The site requires no application build or sign-in. Node.js runs the repository checks. Vercel routing and response settings live in [vercel.json](vercel.json). Provider logos identify tools discussed on the site. They imply no partnership.
 
 ## Run locally
 
@@ -31,20 +36,18 @@ python3 -m http.server 8080 --bind 127.0.0.1
 
 Open `http://127.0.0.1:8080`.
 
+The static server previews files directly. For the skill guide, open `/skills.html` locally. Clean routes such as `/skills` rely on the hosting configuration.
+
 ## Source guide
 
-| Area | Purpose |
+| File | Purpose |
 | --- | --- |
-| `index.html` | Main product page |
-| `styles.css`, `skills.css` | Shared typography and layout, then reference page styles |
-| `assets/landing/v3/layout.css`, `showcase.css` | Landing page layout, typography, motion and responsive components |
-| `assets/landing/v3/app.js` | Navigation, disclosures, routing animation and installation tabs |
-| `assets/landing/v3/network.js` | Interactive beetle network, task diagrams and closing illustration |
-| `assets/landing/v3/showcase.js` | Scrollable model carousel |
-| `skills.html` | Searchable guide to the router, core and specialists |
-| `assets/` | Original artwork and supporting media |
-| `privacy.html`, `terms.html`, `support.html` | Supporting public pages |
-| `vercel.json` | Hosting and response configuration |
+| [index.html](index.html) | Product page, routing examples, research and installation panels |
+| [layout.css](assets/landing/v3/layout.css) and [showcase.css](assets/landing/v3/showcase.css) | Typography, responsive sections and motion |
+| [network.js](assets/landing/v3/network.js) | Beetle map, task diagrams and closing illustration |
+| [showcase.js](assets/landing/v3/showcase.js) | Scrollable model carousel |
+| [styles.css](styles.css) and [skills.css](skills.css) | Shared page styles and the skill directory |
+| [Privacy](privacy.html), [terms](terms.html) and [support](support.html) | Public information and setup help |
 
 [DESIGN.md](DESIGN.md) records the visual direction. Keep product claims and paper references aligned with the source Fabius repository.
 
