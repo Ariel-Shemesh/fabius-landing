@@ -4,7 +4,8 @@ These files style repository documentation only. They do not change the project 
 Original layout: Ariel Shemesh repository documentation.
 Technology marks identify tools used or referenced in the repository; they do not imply endorsement.
 
-Header artwork: custom contour typography, grain and project-specific linework, generated with OpenAI ImageGen using the owner's Fabius artwork as a style reference. Decorative artwork, not an architecture diagram.
+Current cover (cover.jpg) — Fabius Web. Beetles follow a luminous green path across a landscape of paper bridges. Generated with OpenAI ImageGen for the repository README.
+Legacy artwork (readme-banner.webp): custom contour typography, grain and project-specific linework, generated with OpenAI ImageGen using the owner's Fabius artwork as a style reference. Decorative artwork, not an architecture diagram.
 
 Technology icons are reproduced from Simple Icons, with scaling and a label/background.
 

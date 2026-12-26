@@ -1,10 +1,10 @@
-![Fabius skill map drawn as a network of beetles](.github/assets/cover.jpg)
+![Fabius Web — beetles follow a luminous green path across a landscape of paper bridges](.github/assets/cover.jpg)
 
-# Fabius Website
+# Fabius Web · Interactive skill map
 
-[Explore the site](https://fabius-landing.vercel.app) · [Get the Fabius plugin](https://github.com/Ariel-Shemesh/fabius)
+[Explore the site](https://fabius-landing.vercel.app) · [Skill guide](https://fabius-landing.vercel.app/skills) · [Get the Fabius plugin](https://github.com/Ariel-Shemesh/fabius)
 
-Select a beetle to see which skill it represents. Then follow a request through the router and Parcus to the two specialists chosen for the task. The site explains how Fabius makes that choice and gives visitors installation steps for Claude Code, Codex and Grok Build.
+Choose a beetle on the map to explore its skill. Then follow a request through the router and Parcus to the two specialists chosen for the task. The site explains how Fabius makes that choice and gives visitors installation steps for Claude Code, Codex and Grok Build.
 
 <p>
   <img src=".github/assets/tech-javascript.svg" alt="JavaScript" height="30" />
